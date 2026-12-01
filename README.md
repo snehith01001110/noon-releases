@@ -12,7 +12,9 @@ editing.
 · [thenoonlight.com](https://thenoonlight.com)
 · [all releases](https://github.com/snehith01001110/noon-releases/releases)
 
-This repository only hosts Noon's downloads; the source code isn't public.
+This repository hosts Noon's downloads and its issue tracker. The source
+code is at [snehith01001110/noon](https://github.com/snehith01001110/noon),
+under the Apache License 2.0.
 
 ## What you need
 
@@ -41,5 +43,7 @@ attach.
 
 ## License
 
-Noon is free to use; copyright © 2026 Snehith Nayak, all rights reserved.
-It's provided as is, without warranty of any kind. See [LICENSE](LICENSE).
+Noon is free and open source under the Apache License 2.0 ([LICENSE](LICENSE),
+[NOTICE](NOTICE)); copyright © 2026 Snehith Nayak. The app also carries the
+licenses of the third-party software it includes (Help → Third-Party
+Notices). It's provided as is, without warranty of any kind.
