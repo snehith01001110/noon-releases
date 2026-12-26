@@ -1,0 +1,45 @@
+name: Report a bug
+description: Something in Noon doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is public. Leave out passwords, keys and private code. In Noon, **Help → Report an Issue** fills in your versions.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, step by step, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: noon
+    attributes:
+      label: Noon version
+      description: Noon → About Noon. For the iPhone app, say so.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS or iOS version, and which computer
+      placeholder: macOS 27.0.1, MacBook Pro M4
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and its version
+      placeholder: Claude Code 2.1.354, or Codex 0.169.0
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: >-
+        Screenshots, or the file Help → Troubleshooting → Save Diagnostics… makes.
+        Look through it before you attach it here, where anyone can read it.
